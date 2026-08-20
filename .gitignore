@@ -1,0 +1,13 @@
+.gradle/
+build/
+.idea/
+*.iml
+.DS_Store
+local.properties
+*.jks
+*.keystore
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+google-play-key.json
